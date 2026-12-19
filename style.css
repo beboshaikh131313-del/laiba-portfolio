@@ -180,6 +180,8 @@ h1 em, h2 em {
 }
 
 .text-link:hover { color: var(--text); }
+.resume-link { color: var(--accent); }
+.resume-link:hover { color: #d7ff99; }
 
 .scene-wrap {
   position: relative;
