@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shaikh Laiba Rizwan, a BSc IT student learning full stack development.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; frame-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Shaikh Laiba Rizwan | Student & Learner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="logo" href="#home" aria-label="Go to home">LS<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#learning">Learning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span></span> Seeking internship & entry-level opportunities</p>
+        <h1>Learning by building.<br><em>Ready to contribute.</em></h1>
+        <p class="intro">I'm <strong>Shaikh Laiba Rizwan</strong>, a SY BSc IT student focused on Full Stack Development. I build practical projects, learn quickly, and bring curiosity, consistency and responsibility to every task.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="text-link" href="#contact">Let's connect <span>→</span></a>
+        </div>
+      </div>
+
+      <div class="scene-wrap reveal" aria-label="Interactive developer card">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="code-card" data-tilt>
+          <div class="card-top">
+            <div class="window-dots"><i></i><i></i><i></i></div>
+            <span>portfolio.js</span>
+          </div>
+          <div class="code-lines">
+            <p><b>const</b> learner = {</p>
+            <p>&nbsp;&nbsp;name: <i>"Laiba"</i>,</p>
+            <p>&nbsp;&nbsp;status: <i>"Student & Learner"</i>,</p>
+            <p>&nbsp;&nbsp;goal: <i>"Internship / Entry-Level"</i>,</p>
+            <p>&nbsp;&nbsp;mindset: <i>"Learn, Build, Improve"</i></p>
+            <p>};</p>
+          </div>
+          <div class="status-pill"><span></span> Open to learning opportunities</div>
+        </div>
+        <div class="floating-badge badge-html">&lt;/&gt;</div>
+        <div class="floating-badge badge-js">JS</div>
+      </div>
+
+      <div class="scroll-cue"><span></span> Scroll to explore</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-number">01 / ABOUT</p>
+        <h2>Student mindset.<br><em>Builder's focus.</em></h2>
+      </div>
+      <div class="about-copy reveal">
+        <p>I am currently in my <strong>Second Year of BSc IT</strong>, developing my understanding of web development through hands-on projects and consistent practice.</p>
+        <p>I approach each project as a chance to learn, improve my problem-solving, and create useful, responsive experiences with clean, understandable code.</p>
+        <div class="mini-stats">
+          <div><strong>SY</strong><span>BSc IT Student</span></div>
+          <div><strong>100%</strong><span>Commitment to learn</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-number">02 / SKILLS</p>
+        <h2>My growing<br><em>toolkit.</em></h2>
+      </div>
+      <div class="skill-grid">
+        <article class="skill-card reveal">
+          <span class="skill-icon">⌘</span>
+          <h3>Frontend</h3>
+          <p>HTML, CSS, JavaScript and responsive interface design.</p>
+          <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-icon">◎</span>
+          <h3>Backend</h3>
+          <p>Learning server-side logic, APIs and database fundamentals.</p>
+          <div class="skill-tags"><span>Node.js</span><span>APIs</span></div>
+        </article>
+        <article class="skill-card reveal">
+          <span class="skill-icon">◇</span>
+          <h3>Creative</h3>
+          <p>Problem-solving, clear communication and a willingness to learn from feedback.</p>
+          <div class="skill-tags"><span>Problem Solving</span><span>Communication</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-number">03 / PROJECTS</p>
+        <h2>Selected<br><em>experiments.</em></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project-card project-featured reveal" data-tilt>
+          <div class="project-art">
+            <div class="project-orb"></div>
+            <div class="project-lines"></div>
+          </div>
+          <div class="project-info">
+            <span>01 / Interactive Web</span>
+            <h3>Portfolio Website</h3>
+            <p>A responsive portfolio with a live particle field, smooth motion and polished interface interactions.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art project-video">
+            <video controls preload="metadata" playsinline aria-label="Netflix clone project demonstration">
+              <source src="WhatsApp Video 2026-12-19 at 9.40.14 PM.mp4" type="video/mp4">
+              Your browser does not support the video element.
+            </video>
+          </div>
+          <div class="project-info">
+            <span>02 / Frontend Project</span>
+            <h3>Netflix Clone</h3>
+            <p>A Netflix-inspired interface recreated with responsive layouts, movie cards and a polished streaming-style experience.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+          </div>
+        </article>
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art project-art-ai">
+            <div class="ai-core"><span>J</span></div>
+            <div class="ai-ring ai-ring-one"></div>
+            <div class="ai-ring ai-ring-two"></div>
+          </div>
+          <div class="project-info">
+            <span>03 / AI Project</span>
+            <h3>Jarvis AI Agents</h3>
+            <p>A voice-controlled Windows assistant with local AI conversations, app and folder opening, web search and spoken responses.</p>
+            <div class="project-tech"><span>Python</span><span>Voice AI</span><span>Ollama</span></div>
+            <div class="project-links">
+              <a href="jarvis/jarvis.py" target="_blank" rel="noopener noreferrer">View source ↗</a>
+              <a href="jarvis/README.md" target="_blank" rel="noopener noreferrer">Read setup ↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card reveal" data-tilt>
+          <div class="project-art project-art-revelo">
+            <iframe src="Revelo/index.html" title="Revelo project preview" loading="lazy" sandbox="allow-scripts"></iframe>
+          </div>
+          <div class="project-info">
+            <span>04 / Web Project</span>
+            <h3>Revelo Project</h3>
+            <p>A business profile and trust platform with profile search, registration, verification guidance and customer feedback forms.</p>
+            <div class="project-tech"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links">
+              <a href="Revelo/index.html" target="_blank" rel="noopener noreferrer">Open project ↗</a>
+              <a href="Revelo/index.html" target="_blank" rel="noopener noreferrer">View live preview ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="project-assistant reveal"><span>AI-assisted development</span> — AI was used as my assistant while planning, building and improving my projects.</p>
+      <p class="project-safety reveal"><span>Safety:</span> This portfolio is static and never runs Jarvis or gives website visitors access to your computer.</p>
+    </section>
+
+    <section class="learning section" id="learning">
+      <div class="section-heading reveal">
+        <p class="section-number">04 / LEARNING JOURNEY</p>
+        <h2>Always learning.<br><em>Always growing.</em></h2>
+      </div>
+      <div class="learning-panel reveal">
+        <div class="learning-status">
+          <span></span>
+          <p>Currently exploring</p>
+        </div>
+        <div class="learning-topic" aria-live="polite">
+          <p id="learning-phase">Now learning</p>
+          <h3 id="learning-title">React Fundamentals</h3>
+          <p id="learning-description">Building reusable components and understanding state, props and hooks.</p>
+        </div>
+        <div class="learning-progress">
+          <span id="learning-count">01 / 04</span>
+          <div><i id="learning-bar"></i></div>
+        </div>
+      </div>
+      <p class="learning-note reveal">This section updates as I learn new technologies and complete new milestones.</p>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="contact-inner reveal">
+        <p class="section-number">05 / CONTACT</p>
+        <h2>Have an idea?<br><em>Let's build it.</em></h2>
+        <p>I’m open to learning opportunities, collaborations and projects that challenge me to grow.</p>
+        <div class="contact-actions">
+          <a class="button button-primary" href="mailto:beboshaikh131313@gmail.com">Say hello <span>↗</span></a>
+          <a class="button button-whatsapp" id="whatsapp-share" href="https://wa.me/?text=Check%20out%20Shaikh%20Laiba%20Rizwan%27s%20portfolio" target="_blank" rel="noopener noreferrer">Share on WhatsApp <span>↗</span></a>
+          <a class="button button-gmail" id="gmail-share" href="https://mail.google.com/mail/?view=cm&fs=1&su=Shaikh%20Laiba%20Rizwan%27s%20Portfolio" target="_blank" rel="noopener noreferrer">Share by Gmail <span>↗</span></a>
+        </div>
+        <p class="share-status" id="share-status" aria-live="polite"></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo" href="#home">LS<span>.</span></a>
+    <p>Designed & built with curiosity by Shaikh Laiba Rizwan.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

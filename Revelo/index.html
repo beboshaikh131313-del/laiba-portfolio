@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f3ed">
+    <title>Create your Revelo profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <a class="logo" href="#" aria-label="Revelo home"></a>
+        <nav aria-label="Main navigation">
+            <a href="#search-profiles">Search profiles</a>
+            <a href="#how-it-works">How it works</a>
+            <a href="#trust-profile">Trust profile</a>
+            <a href="#submit-feedback">Leave feedback</a>
+            <a class="nav-cta" href="#register">Get started</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="directory-section" id="search-profiles" aria-labelledby="directory-title">
+            <div class="directory-copy">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> REVELO DIRECTORY</p>
+                <h2 id="directory-title">Search a profile before you deal.</h2>
+                <p>Look up a person or business by their Revelo ID or profile name. Review their verified history, reported issues, and communication ratings.</p>
+            </div>
+            <form class="profile-search-form" id="profile-search-form" role="search">
+                <label for="profile-query">Profile name or Revelo ID</label>
+                <div class="search-control">
+                    <input id="profile-query" name="profile-query" type="search" placeholder="Try RVE-1001 or Sample Retail House" autocomplete="off" required>
+                    <button class="submit-button" type="submit">Search profiles <span aria-hidden="true">→</span></button>
+                </div>
+                <p class="directory-note">Demo profiles are fictional examples. Live search requires a connected profile database.</p>
+            </form>
+            <p class="directory-message" id="directory-message" role="status" aria-live="polite"></p>
+            <div class="search-results" id="search-results" aria-live="polite" hidden></div>
+        </section>
+
+        <section class="registration-layout" id="register">
+            <div class="intro" id="how-it-works">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Better business starts with trust</p>
+                <h1>Know who you’re doing business with.</h1>
+                <p class="intro-copy">Create a profile that helps people build more confident business connections—with identity verification and a clearer view of business history.</p>
+
+                <div class="trust-points" id="trust-profile">
+                    <div class="trust-point">
+                        <span class="point-number">01</span>
+                        <div>
+                            <h2>Verified identity</h2>
+                            <p>Identity verification is designed to happen through a secure, authorized provider.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <span class="point-number">02</span>
+                        <div>
+                            <h2>Community-reported history</h2>
+                            <p>Verified complaints, disputes, outcomes, and ratings from people who have dealt with the profile.</p>
+                        </div>
+                    </div>
+                    <div class="trust-point">
+                        <span class="point-number">03</span>
+                        <div>
+                            <h2>Real interaction feedback</h2>
+                            <p>Communication feedback should come from verified interactions—not self-ratings.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <p class="privacy-note"><span aria-hidden="true">⌑</span> Your Aadhaar number is not requested or stored on this page.</p>
+            </div>
+
+            <section class="form-card" aria-labelledby="form-title">
+                <div class="form-heading">
+                    <div>
+                        <p class="form-kicker">GET STARTED WITH REVELO</p>
+                        <h2 id="form-title">Create your profile</h2>
+                    </div>
+                    <span class="step-indicator">01 <span>/ 02</span></span>
+                </div>
+                <p class="form-description">Start with your details. You can add or update profile information later.</p>
+
+                <form id="profile-form">
+                    <fieldset class="account-type">
+                        <legend>I’m creating a profile as</legend>
+                        <label class="choice-card">
+                            <input type="radio" name="account-type" value="individual" checked>
+                            <span class="choice-icon" aria-hidden="true">◎</span>
+                            <span class="choice-copy"><strong>Individual</strong><small>For myself</small></span>
+                        </label>
+                        <label class="choice-card">
+                            <input type="radio" name="account-type" value="business">
+                            <span class="choice-icon" aria-hidden="true">▦</span>
+                            <span class="choice-copy"><strong>Business holder</strong><small>For a business</small></span>
+                        </label>
+                    </fieldset>
+
+                    <div class="field-grid">
+                        <div class="field field-full">
+                            <label for="full-name">Full name</label>
+                            <input id="full-name" name="full-name" type="text" autocomplete="name" placeholder="As shown on your identity document" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email address</label>
+                            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                        </div>
+                        <div class="field">
+                            <label for="phone">Mobile number</label>
+                            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 00000 00000" required>
+                        </div>
+                        <div class="field field-full">
+                            <label for="password">Create a password</label>
+                            <input id="password" name="password" type="password" autocomplete="new-password" minlength="8" placeholder="At least 8 characters" required>
+                        </div>
+                    </div>
+
+                    <div class="verification-card">
+                        <div class="verification-icon" aria-hidden="true">✓</div>
+                        <div class="verification-copy">
+                            <strong>Identity verification</strong>
+                            <p>Aadhaar verification will use a secure, authorized provider. This prototype does not connect to a verification service.</p>
+                        </div>
+                        <span class="status-badge">Coming soon</span>
+                    </div>
+
+                    <fieldset class="business-fields" id="business-fields" hidden disabled>
+                        <legend>Business profile</legend>
+                        <div class="field-grid">
+                            <div class="field field-full">
+                                <label for="business-name">Business name</label>
+                                <input id="business-name" name="business-name" type="text" placeholder="Registered or trading name" required>
+                            </div>
+                            <div class="field">
+                                <label for="business-type">Business category</label>
+                                <select id="business-type" name="business-type" required>
+                                    <option value="" selected disabled>Select a category</option>
+                                    <option>Retail</option>
+                                    <option>Services</option>
+                                    <option>Manufacturing</option>
+                                    <option>Wholesale and distribution</option>
+                                    <option>Other</option>
+                                </select>
+                            </div>
+                            <div class="field">
+                                <label for="unit-count">Number of business units</label>
+                                <input id="unit-count" name="unit-count" type="number" min="1" step="1" placeholder="e.g. 3" required>
+                            </div>
+                            <div class="field field-full">
+                                <label for="business-location">Business location</label>
+                                <input id="business-location" name="business-location" type="text" autocomplete="address-level2" placeholder="City, state" required>
+                            </div>
+                        </div>
+
+                    </fieldset>
+
+                    <div class="reporting-note">
+                        <strong>Your profile history comes from other users.</strong>
+                        <p>People who have dealt with you can submit complaints, disputes, outcomes, and communication ratings. Reports should be verified before they affect a profile.</p>
+                    </div>
+
+                    <label class="consent-row" for="identity-consent">
+                        <input id="identity-consent" name="identity-consent" type="checkbox" required>
+                        <span>I understand identity verification will require a secure, authorized provider. I will not enter my Aadhaar number on this page.</span>
+                    </label>
+
+                    <button class="submit-button" type="submit">Create my profile <span aria-hidden="true">→</span></button>
+                    <p class="form-footnote">Prototype only: your details are not sent or saved.</p>
+                    <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </section>
+
+        <section class="feedback-section" id="submit-feedback" aria-labelledby="feedback-title">
+            <div class="feedback-intro">
+                <p class="eyebrow"><span class="eyebrow-dot"></span> Your experience matters</p>
+                <h2 id="feedback-title">Done business with someone on Revelo?</h2>
+                <p>Share an honest account of your interaction. Your feedback can help others understand how a profile communicates and handles complaints or disputes.</p>
+                <ul>
+                    <li>Only review someone you have personally dealt with.</li>
+                    <li>Reports are pending until the interaction is verified.</li>
+                    <li>Resolved and unresolved cases are shown separately.</li>
+                </ul>
+            </div>
+
+            <section class="form-card feedback-card" aria-labelledby="feedback-form-title">
+                <div class="form-heading">
+                    <div>
+                        <p class="form-kicker">FEEDBACK FROM REAL INTERACTIONS</p>
+                        <h2 id="feedback-form-title">Share your experience</h2>
+                    </div>
+                </div>
+                <p class="form-description">Rate communication and report an issue if one occurred.</p>
+
+                <form id="feedback-form">
+                    <div class="field-grid">
+                        <div class="field">
+                            <label for="review-profile">Profile name or Revelo ID</label>
+                            <input id="review-profile" name="review-profile" type="text" placeholder="Who did you deal with?" required>
+                        </div>
+                        <div class="field">
+                            <label for="interaction-type">Your interaction</label>
+                            <select id="interaction-type" name="interaction-type" required>
+                                <option value="" selected disabled>Select one</option>
+                                <option>Bought goods or services</option>
+                                <option>Sold goods or services</option>
+                                <option>Worked together</option>
+                                <option>Other business interaction</option>
+                            </select>
+                        </div>
+                        <div class="field field-full">
+                            <label for="interaction-date">When did it happen?</label>
+                            <input id="interaction-date" name="interaction-date" type="month" required>
+                        </div>
+                    </div>
+
+                    <fieldset class="rating-fieldset">
+                        <legend>How was their communication?</legend>
+                        <p class="rating-help">Consider clarity, responsiveness, and follow-through.</p>
+                        <div class="rating-options">
+                            <label><input type="radio" name="communication-rating" value="1" required><span>1</span><small>Poor</small></label>
+                            <label><input type="radio" name="communication-rating" value="2"><span>2</span><small>Fair</small></label>
+                            <label><input type="radio" name="communication-rating" value="3"><span>3</span><small>Okay</small></label>
+                            <label><input type="radio" name="communication-rating" value="4"><span>4</span><small>Good</small></label>
+                            <label><input type="radio" name="communication-rating" value="5"><span>5</span><small>Great</small></label>
+                        </div>
+                    </fieldset>
+
+                    <div class="field issue-type-field">
+                        <label for="case-type">Did a complaint or dispute happen?</label>
+                        <select id="case-type" name="case-type">
+                            <option value="none" selected>No issue to report</option>
+                            <option value="complaint">Complaint</option>
+                            <option value="dispute">Dispute</option>
+                        </select>
+                    </div>
+
+                    <fieldset class="case-details" id="case-details" hidden disabled>
+                        <legend>Issue details</legend>
+                        <div class="field">
+                            <label for="case-outcome">Current outcome</label>
+                            <select id="case-outcome" name="case-outcome" required>
+                                <option value="" selected disabled>Select outcome</option>
+                                <option value="unresolved">Ongoing or unresolved</option>
+                                <option value="resolved">Resolved</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="case-description">What happened?</label>
+                            <textarea id="case-description" name="case-description" rows="4" maxlength="1000" placeholder="Describe the issue factually. Do not include Aadhaar, payment, or other sensitive details." required></textarea>
+                        </div>
+                    </fieldset>
+
+                    <div class="field">
+                        <label for="communication-comment">Anything to add about the communication? <span>(optional)</span></label>
+                        <textarea id="communication-comment" name="communication-comment" rows="3" maxlength="500" placeholder="Keep feedback specific and respectful."></textarea>
+                    </div>
+
+                    <label class="consent-row" for="interaction-confirmation">
+                        <input id="interaction-confirmation" name="interaction-confirmation" type="checkbox" required>
+                        <span>I confirm that I personally dealt with this profile and have described the interaction honestly.</span>
+                    </label>
+
+                    <button class="submit-button" type="submit">Submit feedback for review <span aria-hidden="true">→</span></button>
+                    <p class="form-footnote">Prototype only: feedback is not sent, stored, or verified yet.</p>
+                    <p class="form-message" id="feedback-message" role="status" aria-live="polite"></p>
+                </form>
+            </section>
+        </section>
+    </main>
+
+    <script>
+        const profileForm = document.querySelector("#profile-form");
+        const businessFields = document.querySelector("#business-fields");
+        const formMessage = document.querySelector("#form-message");
+        const accountTypeOptions = document.querySelectorAll('input[name="account-type"]');
+        const caseType = document.querySelector("#case-type");
+        const caseDetails = document.querySelector("#case-details");
+        const feedbackForm = document.querySelector("#feedback-form");
+        const feedbackMessage = document.querySelector("#feedback-message");
+        const profileSearchForm = document.querySelector("#profile-search-form");
+        const profileQuery = document.querySelector("#profile-query");
+        const directoryMessage = document.querySelector("#directory-message");
+        const searchResults = document.querySelector("#search-results");
+
+        const demoProfiles = [
+            {
+                id: "RVE-1001",
+                name: "Sample Retail House",
+                category: "Business holder · Retail",
+                location: "Pune, Maharashtra",
+                units: 3,
+                reports: [
+                    { type: "Complaint", date: "14 May 2026", outcome: "Resolved", verified: true, summary: "Example report: a delivery issue was resolved after follow-up." },
+                    { type: "Dispute", date: "02 June 2026", outcome: "Ongoing", verified: true, summary: "Example report: a service-terms dispute is still ongoing." },
+                    { type: "Complaint", date: "18 June 2026", outcome: "Pending review", verified: false, summary: "Example report waiting for interaction verification." }
+                ],
+                reviews: [
+                    { rating: 5, date: "12 June 2026", comment: "Example feedback: clear updates and good follow-through." },
+                    { rating: 4, date: "21 May 2026", comment: "Example feedback: communication was helpful." },
+                    { rating: 5, date: "08 May 2026", comment: "Example feedback: responded promptly to questions." }
+                ]
+            },
+            {
+                id: "RVE-1002",
+                name: "Demo Services Collective",
+                category: "Business holder · Services",
+                location: "Ahmedabad, Gujarat",
+                units: 2,
+                reports: [
+                    { type: "Dispute", date: "09 April 2026", outcome: "Resolved", verified: true, summary: "Example report: a billing dispute was resolved." }
+                ],
+                reviews: [
+                    { rating: 4, date: "03 June 2026", comment: "Example feedback: polite and clear communication." },
+                    { rating: 3, date: "18 April 2026", comment: "Example feedback: follow-up took longer than expected." }
+                ]
+            }
+        ];
+
+        function createTextElement(tagName, className, text) {
+            const element = document.createElement(tagName);
+            element.className = className;
+            element.textContent = text;
+            return element;
+        }
+
+        function createMetric(label, value, detail) {
+            const metric = document.createElement("div");
+            metric.className = "profile-metric";
+            metric.append(
+                createTextElement("span", "metric-label", label),
+                createTextElement("strong", "metric-value", value),
+                createTextElement("small", "metric-detail", detail)
+            );
+            return metric;
+        }
+
+        function renderProfile(profile) {
+            const card = document.createElement("article");
+            card.className = "profile-result";
+
+            const heading = document.createElement("div");
+            heading.className = "profile-result-heading";
+            const identity = document.createElement("div");
+            identity.append(
+                createTextElement("p", "profile-id", profile.id),
+                createTextElement("h3", "profile-name", profile.name),
+                createTextElement("p", "profile-meta", `${profile.category} · ${profile.location}`)
+            );
+            heading.append(
+                identity,
+                createTextElement("span", "profile-verified", "Identity verified · demo")
+            );
+            card.append(heading);
+
+            const verifiedReports = profile.reports.filter((report) => report.verified);
+            const complaints = verifiedReports.filter((report) => report.type === "Complaint");
+            const disputes = verifiedReports.filter((report) => report.type === "Dispute");
+            const averageRating = profile.reviews.length
+                ? (profile.reviews.reduce((total, review) => total + review.rating, 0) / profile.reviews.length).toFixed(1)
+                : "—";
+            const metrics = document.createElement("div");
+            metrics.className = "profile-metrics";
+            metrics.append(
+                createMetric("Business units", String(profile.units), "Listed on profile"),
+                createMetric("Verified complaints", String(complaints.length), `${complaints.filter((report) => report.outcome === "Resolved").length} resolved`),
+                createMetric("Verified disputes", String(disputes.length), `${disputes.filter((report) => report.outcome === "Resolved").length} resolved`),
+                createMetric("Communication", `${averageRating} / 5`, `${profile.reviews.length} example reviews`)
+            );
+            card.append(metrics);
+
+            const history = document.createElement("section");
+            history.className = "profile-history";
+            history.append(createTextElement("h4", "", "Complaint & dispute history"));
+            history.append(createTextElement("p", "history-help", "Only verified reports contribute to totals. New reports remain marked as pending."));
+            if (profile.reports.length === 0) {
+                history.append(createTextElement("p", "empty-history", "No reports in this demo profile."));
+            } else {
+                const reportList = document.createElement("div");
+                reportList.className = "report-list";
+                profile.reports.forEach((report) => {
+                    const reportItem = document.createElement("article");
+                    reportItem.className = "report-item";
+                    const reportTop = document.createElement("div");
+                    reportTop.className = "report-top";
+                    reportTop.append(
+                        createTextElement("strong", "report-type", report.type),
+                        createTextElement("span", report.verified ? "report-status" : "report-status pending", report.verified ? report.outcome : "Pending verification")
+                    );
+                    reportItem.append(
+                        reportTop,
+                        createTextElement("p", "report-date", report.date),
+                        createTextElement("p", "report-summary", report.summary)
+                    );
+                    reportList.append(reportItem);
+                });
+                history.append(reportList);
+            }
+            card.append(history);
+
+            const reviewHistory = document.createElement("section");
+            reviewHistory.className = "review-history";
+            reviewHistory.append(createTextElement("h4", "", "Recent communication feedback"));
+            if (profile.reviews.length === 0) {
+                reviewHistory.append(createTextElement("p", "empty-history", "No communication ratings in this demo profile."));
+            } else {
+                profile.reviews.forEach((review) => {
+                    const reviewItem = document.createElement("blockquote");
+                    reviewItem.className = "review-item";
+                    reviewItem.append(
+                        createTextElement("p", "review-comment", `“${review.comment}”`),
+                        createTextElement("footer", "review-meta", `${review.rating} / 5 · ${review.date} · Example review`)
+                    );
+                    reviewHistory.append(reviewItem);
+                });
+            }
+            card.append(reviewHistory);
+            return card;
+        }
+
+        profileSearchForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            const query = profileQuery.value.trim().toLowerCase();
+            if (!query) {
+                searchResults.replaceChildren();
+                searchResults.hidden = true;
+                directoryMessage.textContent = "Enter a profile name or Revelo ID to search.";
+                return;
+            }
+
+            const matches = demoProfiles.filter((profile) =>
+                profile.id.toLowerCase().includes(query) || profile.name.toLowerCase().includes(query)
+            );
+
+            searchResults.replaceChildren();
+            searchResults.hidden = matches.length === 0;
+            directoryMessage.textContent = matches.length
+                ? `${matches.length} demo profile${matches.length === 1 ? "" : "s"} found.`
+                : "No demo profiles match that name or ID.";
+
+            matches.forEach((profile) => searchResults.append(renderProfile(profile)));
+        });
+
+        function updateAccountType() {
+            const isBusiness = document.querySelector('input[name="account-type"]:checked').value === "business";
+            businessFields.hidden = !isBusiness;
+            businessFields.disabled = !isBusiness;
+            formMessage.textContent = "";
+        }
+
+        accountTypeOptions.forEach((option) => option.addEventListener("change", updateAccountType));
+
+        function updateCaseDetails() {
+            const hasCase = caseType.value !== "none";
+            caseDetails.hidden = !hasCase;
+            caseDetails.disabled = !hasCase;
+        }
+
+        caseType.addEventListener("change", updateCaseDetails);
+
+        profileForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            formMessage.textContent = "Your demo profile is ready to preview. Nothing has been sent or saved.";
+        });
+
+        feedbackForm.addEventListener("submit", (event) => {
+            event.preventDefault();
+            feedbackMessage.textContent = "Demo feedback received. In the live app, it would be verified before affecting the profile.";
+        });
+    </script>
+</body>
+</html>
