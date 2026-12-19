@@ -137,14 +137,15 @@ function updateLearningTopic() {
 
 setInterval(updateLearningTopic, 4000);
 
-const portfolioUrl = window.location.href;
+const publicPortfolioUrl = "https://beboshaikh131313-del.github.io/laiba-portfolio/";
+const portfolioUrl = window.location.hostname === "beboshaikh131313-del.github.io"
+  ? window.location.href
+  : publicPortfolioUrl;
 const shareMessage = `Check out Shaikh Laiba Rizwan's portfolio: ${portfolioUrl}`;
 whatsappShare.href = `https://wa.me/?text=${encodeURIComponent(shareMessage)}`;
 gmailShare.href = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent("Shaikh Laiba Rizwan's Portfolio")}&body=${encodeURIComponent(shareMessage)}`;
 
-if (window.location.protocol === "file:" || ["localhost", "127.0.0.1", "0.0.0.0"].includes(window.location.hostname)) {
-  shareStatus.textContent = "The share link opens, but it will only work for others after the portfolio is hosted online.";
-}
+shareStatus.textContent = "Sharing your public portfolio link.";
 
 resizeCanvas();
 drawParticles();
