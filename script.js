@@ -61,7 +61,7 @@ if (window.matchMedia("(pointer: fine)").matches) {
       const rect = element.getBoundingClientRect();
       const x = (event.clientX - rect.left) / rect.width - 0.5;
       const y = (event.clientY - rect.top) / rect.height - 0.5;
-      element.style.transform = `perspective(1000px) rotateX(${-y * 8}deg) rotateY(${x * 8}deg) translateZ(8px)`;
+      element.style.transform = `perspective(1000px) rotateX(${-y * 10}deg) rotateY(${x * 10}deg) translateZ(12px)`;
     });
     element.addEventListener("pointerleave", () => {
       element.style.transform = "";
