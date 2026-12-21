@@ -197,15 +197,23 @@
         <p class="section-number">04 / RESUME</p>
         <h2>My experience,<br><em>at a glance.</em></h2>
       </div>
-      <div class="resume-panel reveal">
+      <div class="resume-panel reveal" data-tilt>
         <div class="resume-toolbar">
           <div>
             <span>Shaikh Laiba Rizwan</span>
             <small>Resume / BSc IT Student</small>
           </div>
-          <a class="button button-primary" href="Laiba_Rizwan_Shaikh_Resume_Updated.pdf" download>Download PDF <span>↓</span></a>
+          <div class="resume-actions">
+            <a class="button button-primary" href="Laiba_Rizwan_Shaikh_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer">Open PDF <span>↗</span></a>
+            <a class="button button-secondary" href="Laiba_Rizwan_Shaikh_Resume_Updated.pdf" download>Download <span>↓</span></a>
+          </div>
         </div>
-        <iframe class="resume-preview" src="Laiba_Rizwan_Shaikh_Resume_Updated.pdf#view=FitH" title="Shaikh Laiba Rizwan resume preview" loading="lazy"></iframe>
+        <div class="resume-viewer">
+          <iframe class="resume-preview" src="Laiba_Rizwan_Shaikh_Resume_Updated.pdf#view=FitH" title="Shaikh Laiba Rizwan resume preview" loading="lazy"></iframe>
+          <object class="resume-fallback" data="Laiba_Rizwan_Shaikh_Resume_Updated.pdf#view=FitH" type="application/pdf">
+            <a href="Laiba_Rizwan_Shaikh_Resume_Updated.pdf" target="_blank" rel="noopener noreferrer">Open resume PDF</a>
+          </object>
+        </div>
       </div>
     </section>
 

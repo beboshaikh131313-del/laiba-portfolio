@@ -69,6 +69,19 @@ if (window.matchMedia("(pointer: fine)").matches) {
   });
 }
 
+const resumePanel = document.querySelector(".resume-panel");
+if (resumePanel && window.matchMedia("(pointer: fine)").matches) {
+  resumePanel.addEventListener("pointermove", (event) => {
+    const rect = resumePanel.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+    resumePanel.style.transform = `perspective(1200px) rotateX(${-y * 3}deg) rotateY(${x * 3}deg) translateZ(6px)`;
+  });
+  resumePanel.addEventListener("pointerleave", () => {
+    resumePanel.style.transform = "";
+  });
+}
+
 const observer = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
     if (entry.isIntersecting) {

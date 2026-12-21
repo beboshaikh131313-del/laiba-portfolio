@@ -550,12 +550,30 @@ h1 em, h2 em {
   background: linear-gradient(145deg, rgba(184,255,61,0.025), transparent 55%);
 }
 .resume-panel {
+  position: relative;
   margin-top: 70px;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: var(--surface);
-  box-shadow: 0 35px 90px rgba(0,0,0,0.32);
+  box-shadow:
+    0 45px 110px rgba(0,0,0,0.48),
+    0 12px 38px rgba(184,255,61,0.08),
+    inset 0 1px rgba(255,255,255,0.08);
+  transform-style: preserve-3d;
+  transition: transform 0.12s ease-out, box-shadow 0.3s ease;
+  perspective: 1200px;
+}
+.resume-panel::before {
+  content: "";
+  position: absolute;
+  inset: 12px -14px -14px 14px;
+  z-index: -1;
+  border: 1px solid rgba(184,255,61,0.16);
+  border-radius: inherit;
+  background: rgba(10,14,20,0.72);
+  transform: translateZ(-28px);
+  pointer-events: none;
 }
 .resume-toolbar {
   display: flex;
@@ -568,12 +586,29 @@ h1 em, h2 em {
 .resume-toolbar > div { display: flex; flex-direction: column; }
 .resume-toolbar span { font-family: "Syne", sans-serif; font-weight: 700; }
 .resume-toolbar small { color: var(--muted); }
+.resume-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.button-secondary {
+  border: 1px solid var(--line);
+  color: var(--text);
+  background: rgba(255,255,255,0.04);
+}
+.button-secondary:hover { background: rgba(255,255,255,0.08); }
+.resume-viewer {
+  position: relative;
+  background: #e8e8e8;
+}
 .resume-preview {
   display: block;
   width: 100%;
   height: min(850px, 78vh);
   border: 0;
   background: #e8e8e8;
+}
+.resume-fallback {
+  display: none;
+  width: 100%;
+  height: min(850px, 78vh);
+  border: 0;
 }
 
 .learning {
@@ -764,6 +799,8 @@ footer a:last-child:hover { color: var(--accent); }
   .contact-actions { flex-direction: column; align-items: center; }
   .resume-toolbar { align-items: flex-start; flex-direction: column; }
   .resume-preview { height: 72vh; }
+  .resume-actions { width: 100%; }
+  .resume-actions .button { flex: 1; }
   footer { flex-direction: column; gap: 16px; text-align: center; }
 }
 
