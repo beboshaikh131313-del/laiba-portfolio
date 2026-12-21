@@ -798,7 +798,8 @@ footer a:last-child:hover { color: var(--accent); }
   .project-art { height: 300px; }
   .contact-actions { flex-direction: column; align-items: center; }
   .resume-toolbar { align-items: flex-start; flex-direction: column; }
-  .resume-preview { height: 72vh; }
+  .resume-preview { display: none; }
+  .resume-fallback { display: block; height: 72vh; }
   .resume-actions { width: 100%; }
   .resume-actions .button { flex: 1; }
   footer { flex-direction: column; gap: 16px; text-align: center; }
