@@ -521,6 +521,48 @@ h1 em, h2 em {
   background: white;
 }
 
+.project-art-vital {
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255,75,98,0.18), transparent 36%),
+    linear-gradient(145deg, #251119, #10151d 58%, #080b10);
+}
+.vital-pulse {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(255,117,138,0.28);
+  border-radius: 50%;
+  background: rgba(255,75,98,0.08);
+  box-shadow: 0 0 60px rgba(255,75,98,0.18);
+}
+.vital-heart {
+  color: #ff657d;
+  font-size: 4.6rem;
+  line-height: 1;
+  text-shadow: 0 0 28px rgba(255,101,125,0.55);
+  animation: float 3.6s ease-in-out infinite;
+}
+.vital-line {
+  position: absolute;
+  width: 115%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #ff657d, transparent);
+  box-shadow: 0 0 12px rgba(255,101,125,0.6);
+}
+.vital-orb {
+  position: absolute;
+  border: 1px solid rgba(255,117,138,0.22);
+  border-radius: 50%;
+  animation: pulse-ring 3.2s ease-out infinite;
+}
+.vital-orb-one { width: 250px; height: 250px; }
+.vital-orb-two { width: 330px; height: 330px; animation-delay: 1.6s; }
+
 .project-assistant {
   margin: 22px 0 0;
   color: var(--muted);
